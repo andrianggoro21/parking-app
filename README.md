@@ -55,10 +55,9 @@ parking-app/
 │   └── repository/   # Data management
 ├── pkg/
 │   └── calculator/   # Utility functions
-├── test/             # Test files
-└── docs/             # Documentation
+└── test/             # Test files
 ```
 
 ## Author
 
-Built for VocaGame Technical Test
+Project - Parking Management System

@@ -28,8 +28,8 @@ go.work
 .DS_Store
 Thumbs.db
 
-# Documentation files (PDF)
-docs/*.pdf
+# Documentation files
+docs/
 
 # Build output
 bin/
